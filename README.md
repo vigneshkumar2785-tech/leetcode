@@ -54,6 +54,7 @@
 | [0066-plus-one](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0066-plus-one) |
 | [0258-add-digits](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1872-stone-game-viii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1872-stone-game-viii) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -196,4 +197,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
