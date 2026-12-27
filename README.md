@@ -35,6 +35,7 @@
 | [0344-reverse-string](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0541-reverse-string-ii) |
+| [3894-traffic-signal-color](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -59,6 +60,7 @@
 | [1872-stone-game-viii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1872-stone-game-viii) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2544-alternating-digit-sum](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2544-alternating-digit-sum) |
+| [3894-traffic-signal-color](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -117,6 +119,7 @@
 | ------- |
 | [0258-add-digits](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0258-add-digits) |
 | [3842-toggle-light-bulbs](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
