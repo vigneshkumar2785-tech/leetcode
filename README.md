@@ -26,6 +26,7 @@
 | [1470-shuffle-the-array](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1470-shuffle-the-array) |
 | [1872-stone-game-viii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1872-stone-game-viii) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3842-toggle-light-bulbs](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## String
@@ -101,6 +102,7 @@
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0643-maximum-average-subarray-i](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [2760-longest-even-odd-subarray-with-threshold](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
 |  |
