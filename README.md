@@ -25,6 +25,7 @@
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1470-shuffle-the-array](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1470-shuffle-the-array) |
 | [1872-stone-game-viii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/1872-stone-game-viii) |
+| [2460-apply-operations-to-an-array](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2760-longest-even-odd-subarray-with-threshold) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3364-minimum-positive-sum-subarray) |
@@ -97,6 +98,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0541-reverse-string-ii](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0541-reverse-string-ii) |
+| [2460-apply-operations-to-an-array](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2460-apply-operations-to-an-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -120,6 +122,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/0258-add-digits) |
+| [2460-apply-operations-to-an-array](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/2460-apply-operations-to-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/vigneshkumar2785-tech/leetcode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
