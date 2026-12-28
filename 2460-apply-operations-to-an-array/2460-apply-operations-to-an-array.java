@@ -14,20 +14,23 @@ class Solution {
             right++;
         }
          left = 0;
-        for(right = 0; right < n;right++)
+         right = 0; 
+         while(right < n)
         {
             if(nums[right] !=0)
             {
-                nums[left] = nums[right];
-                left++;
+               int temp = nums[left];
+               nums[left] = nums[right];
+               nums[right] = temp;
+               left++;
+               right++;
+            }
+            else
+            {
+                right++;
             }
         }
-        while(left < n)
-        {
-            nums[left] = 0;
-            left++;
-
-        }
+       
         return nums;
 
     }
